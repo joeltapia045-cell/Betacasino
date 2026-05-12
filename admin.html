@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- BOTÓN -->
+  <button onclick="togglePanel()">
+    Crear moderador
+  </button>
+
+  <!-- PANEL COMPLETO (TODO SE OCULTA / MUESTRA) -->
+  <div id="panel" class="hidden">
+
+    <div id="createPanel">
+
+      <input id="user" placeholder="Usuario">
+      <input id="pass" placeholder="Contraseña">
+
+      <select id="role">
+        <option value="user">User</option>
+        <option value="moderator">Moderator</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <button onclick="createUser()">Crear</button>
+
+    </div>
+
+    <div id="list"></div>
+
+  </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b0f1a;
+  color: white;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+.container {
+  width: 90vw;
+  max-width: 700px;
+
+  min-height: 90vh;
+  margin: 5vh auto;
+
+  padding: 20px;
+
+  background: #111827;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+
+  overflow-y: auto;
+}
+
+/* =========================
+   OCULTAR
+========================= */
+.hidden {
+  display: none;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+.top-panel {
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* =========================
+   INPUTS Y SELECT
+========================= */
+input, select {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #0b0f1a;
+  color: white;
+}
+
+/* =========================
+   BOTONES GENERALES
+========================= */
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  background: gold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+
+/* =========================
+   LISTA USUARIOS
+========================= */
+.list {
+  margin-top: 20px;
+}
+
+.user-card {
+  background: #1f2937;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: relative; /* 🔥 IMPORTANTE */
+}
+
+/* =========================
+   BOTÓN ELIMINAR (SI LO USAS)
+========================= */
+.user-card button {
+  width: auto;
+  padding: 6px 10px;
+  margin-top: 0;
+  background: red;
+  color: white;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* =========================
+   MENÚ ⋮
+========================= */
+.menu-wrapper {
+  position: relative;
+  margin-left: 10px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+
+  top: 100%;
+  right: 0;
+
+  background: #111827;
+  border-radius: 8px;
+  width: 140px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  z-index: 9999;
+}
+
+.dropdown button {
+  width: 100%;
+  background: none;
+  color: white;
+  padding: 8px;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdown button:hover {
+  background: #1f2937;
+}
+
+/* =========================
+   📱 ANDROID
+========================= */
+@media (max-width: 768px) {
+
+  .container {
+    width: 95vw;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  input, select {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .user-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .user-card button {
+    width: 100%;
+  }
+}

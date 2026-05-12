@@ -1,0 +1,718 @@
+/* ====================
+RESET
+==================== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+
+body, .page-wrapper, .main{
+  margin:0;
+  padding:0;
+}
+
+
+html, body{
+  overflow-x:hidden;
+}
+
+body{
+  margin:0;
+  padding:0;
+  background:#0d0d0d;
+  color:#111;
+  padding-bottom:80px; /* espacio para barra */
+}
+
+/* ====================
+TOPBAR
+==================== */
+.topbar{
+  position:relative;
+  height:60px;
+  display:flex;
+  align-items:center;
+  padding:0 10px;
+  background:#1e1e1e;
+
+  margin:0; /* 🔥 clave */
+  border-bottom:1px solid #222;
+}
+
+
+*{
+  max-width:100%;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+}
+
+.logo img{
+  height:28px;
+  width:auto;
+  max-width:120px;
+  object-fit:contain;
+}
+
+/* USER AREA */
+.user-area{
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.login-btn{
+  color:white;
+  background:#444;
+  padding:8px 12px;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+.login-btn:hover{
+  background:#666;
+}
+
+/* PERFIL */
+/* avatar */
+.user-icon{
+  display:none;
+}
+
+.user-icon img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+
+
+/* saldo */
+.balance{
+  background:gold;
+  color:#111;
+  padding:6px 10px;
+  border-radius:8px;
+  font-weight:bold;
+  display:none;
+}
+
+/* ====================
+MAIN
+==================== */
+.main{
+  padding:0px;
+}
+
+/* ====================
+QUICK GAMES
+==================== */
+.quick-games{
+  background:#151515;
+  border-radius:0px;
+  padding:0;
+  margin-bottom:0px;
+  overflow:hidden;
+}
+
+.quick-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+  color:#777;
+}
+
+.quick-header h2{
+  color:gold;
+  font-size:24px;
+}
+
+.quick-header span{
+  color:#888;
+}
+.quick-slider::-webkit-scrollbar{
+  display:none;
+}
+
+/* OCULTAR SCROLLBAR */
+.quick-slider::-webkit-scrollbar{
+  display:none;
+}
+
+.quick-slider::-webkit-scrollbar{
+  display:none;
+}
+
+
+/* ====================
+BOTTOM BAR (MEJORADA)
+==================== */
+.bottom-bar{
+  background:#fff;
+  border-top:2px solid #ddd;
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  height:70px;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  padding:0 20px;
+  z-index:999999;
+}
+
+
+
+
+/* IZQUIERDA */
+.bottom-login{
+  background:#ffffff;
+  color:#777;
+  padding:6px 10px;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:15px;
+}
+
+.bottom-login:hover{
+  color:#000;
+}
+
+/* DERECHA (grupo menú) */
+/* grupo derecho */
+.bottom-right{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+/* FAVORITOS */
+.fav-item{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  user-select:none;
+}
+
+
+/* estrella */
+.fav-icon{
+  font-size:18px;
+  color:#777;
+  margin-bottom:3px;
+  transition:0.2s;
+}
+
+/* texto */
+.fav-text{
+  font-size:14px;
+  color:#777;
+  transition:0.2s;
+}
+
+/* hover */
+.fav-item:hover .fav-icon,
+.fav-item:hover .fav-text{
+  color:#000;
+}
+
+/* grupo interno (IMPORTANTE) */
+/* menú */
+.menu-item{
+  display:flex;
+  flex-direction:column; /* 👈 pone rayas arriba y texto abajo */
+  align-items:center;
+  cursor:pointer;
+}
+
+/* 3 rayas */
+.menu-icon{
+  width:26px;
+  height:18px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  margin-bottom:4px; /* 👈 separa de “Menu” */
+}
+
+.menu-icon span{
+  height:3px;
+  background:#777;
+  border-radius:3px;
+}
+
+/* texto */
+.menu-text{
+  color:#777;
+  font-size:15px;
+  font-weight:500;
+}
+
+/* hover */
+.menu-item:hover .menu-text{
+  color:#000;
+}
+
+.menu-item:hover .menu-icon span{
+  background:#000;
+}
+
+/* ====================
+RESPONSIVE
+==================== */
+  /* ====================
+RESPONSIVE
+==================== */
+@media(max-width:768px){
+
+  .quick-header h2{
+    font-size:20px;
+    color:#777;
+  }
+
+  .login-btn{
+    padding:6px 10px;
+    font-size:13px;
+  }
+
+  .user-icon img{
+    width:35px;
+    height:35px;
+  }
+
+  .quick-card{
+    width:115px;
+    height:135px;
+    font-size:16px;
+  }
+
+}
+
+a{
+  text-decoration:none;
+}
+
+/* ====================
+PROFILE BAR TOP
+==================== */
+ .profile-bar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:70px;
+  background:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 15px;
+  z-index:1000000;
+
+  border-bottom:1px solid #ddd;
+
+  transform:translateY(-100%);
+  transition:0.25s ease;
+  visibility:hidden;
+  opacity:0;
+}
+
+.profile-bar.active{
+  transform:translateY(0);
+  visibility:visible;
+  opacity:1;
+}
+
+.profile-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.profile-icon{
+  width:45px;
+  height:45px;
+  background:#f1f1f1;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+
+.profile-icon img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.profile-data{
+  display:flex;
+  flex-direction:column;
+}
+
+.profile-name{
+  font-size:15px;
+  font-weight:bold;
+  color:#111;
+}
+
+.profile-balance{
+  font-size:13px;
+  color:#111;
+}
+
+.profile-close{
+  font-size:22px;
+  font-weight:bold;
+  color:#111;
+  cursor:pointer;
+  padding:5px 10px;
+}
+
+.profile-close:hover{
+  color:red;
+}
+.profile-screen{
+  position:fixed;
+  overflow:hidden;
+  top:0;
+  left:0;
+  width:100%;
+  height:100vh;
+  background:#fff;
+  z-index:999999;
+
+  display:none;
+  flex-direction:column;
+}
+
+/* cuando está activo */
+.profile-screen.active{
+  display:flex;
+}
+
+/* barra superior del perfil */
+.profile-top{
+  border-bottom:1px solid #e0e0e0;
+  height:70px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 15px;
+  border-bottom:1px solid #ddd;
+}
+
+/* lado izquierdo */
+.profile-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.profile-avatar{
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  overflow:hidden;
+  background:#eee;
+}
+
+.profile-avatar img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* texto */
+.profile-name{
+  font-weight:bold;
+  color:#111;
+}
+
+.profile-balance{
+  font-size:13px;
+  color:#111;
+}
+
+/* cerrar */
+.profile-close{
+  font-size:24px;
+  cursor:pointer;
+  padding:5px 10px;
+}
+
+/* CONTENEDOR */
+.profile-menu{
+  position:absolute;
+  right:0;
+  top:70px;
+
+  width:100%;
+
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end; /* 👈 todo pegado a la derecha */
+
+  pointer-events:auto;
+}
+
+/* ITEMS */
+.profile-option{
+  width:100vw;   /* 👈 CLAVE: atraviesa toda la pantalla */
+  max-width:100vw;
+
+  padding:14px 20px;
+
+  text-align:right;
+
+  position:relative;
+
+  font-size:14px;
+  color:#111;
+
+  cursor:pointer;
+}
+
+
+/* HOVER */
+.profile-option:hover{
+  background:#fafafa;
+  transform:none; /* 👈 importante */
+}
+
+.profile-option::before{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+
+  top:0;
+
+  height:1px;
+  background:#e0e0e0;
+}
+
+
+.profile-option:last-child::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+
+  height:1px;
+  background:#e0e0e0;
+}
+
+.profile-option.logout{
+  color:#d10000;
+  border-top:1px solid #e0e0e0;
+  border-bottom:1px solid #e0e0e0;
+}
+
+.profile-option.logout:hover{
+  color:#ff0000;
+}
+
+
+.fast-bar{
+  width:100%;
+  background:#2f2f2f;
+  color:#fff;
+  padding:10px 15px;
+  font-weight:bold;
+  letter-spacing:1px;
+  border-bottom:1px solid #222;
+}
+
+/* ====================
+GAMES BAR
+==================== */
+.games-bar{
+  width:100%;
+
+  background:#2f2f2f;
+
+  color:#fff;
+
+  padding:12px 15px;
+
+  font-weight:bold;
+
+  letter-spacing:1px;
+
+  border-top:1px solid #222;
+
+  border-bottom:1px solid #222;
+}
+
+/* ====================
+GRID DE JUEGOS
+==================== */
+
+.games-grid{
+  display:grid;
+
+  grid-template-columns:1fr 1fr;
+
+  gap:12px;
+
+  padding:12px 10px 20px;
+}
+
+/* CARD */
+.game-box{
+  height:120px;
+
+  border-radius:16px;
+
+  background:linear-gradient(145deg,#2a2a2a,#1b1b1b);
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:#fff;
+
+  font-size:18px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:0.2s ease;
+
+  user-select:none;
+
+  -webkit-tap-highlight-color:transparent;
+}
+
+/* hover */
+.game-box:hover{
+  transform:translateY(-3px);
+  background:#333;
+}
+
+/* =========================
+QUICK SLIDER PRO
+========================= */
+
+.quick-slider{
+  width:100%;
+  overflow:visible;
+
+  padding:12px 10px;
+  background:#151515;
+
+  position:relative;
+
+  -webkit-tap-highlight-color:transparent;
+}
+
+.quick-track{
+  display:flex;
+  flex-wrap:nowrap;
+  gap:12px;
+
+  overflow-x:auto;
+  overflow-y:hidden;
+
+  padding-bottom:4px;
+
+  scroll-behavior:auto;
+
+  -webkit-overflow-scrolling:touch;
+
+  scrollbar-width:none;
+
+  cursor:grab;
+
+  will-change:scroll-position;
+
+  transform:translateZ(0);
+
+  touch-action:pan-x;
+
+  user-select:none;
+}
+.quick-track.dragging{
+  cursor:grabbing;
+}
+
+
+.quick-track::-webkit-scrollbar{
+  display:none;
+}
+
+.profile-info{
+  display:flex;
+  flex-direction:column;
+}
+
+/* CARD */
+.quick-card{
+  flex:0 0 auto;
+
+  width:130px;
+  height:150px;
+
+  border-radius:16px;
+
+  background:linear-gradient(145deg,#2a2a2a,#1c1c1c);
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:#fff;
+  font-weight:700;
+  font-size:18px;
+
+  user-select:none;
+  -webkit-user-select:none;
+
+  cursor:pointer;
+
+  transition:
+    transform 0.18s ease,
+    background 0.18s ease,
+    opacity 0.18s ease;
+
+  outline:none;
+  border:none;
+
+  -webkit-tap-highlight-color:transparent;
+
+  scroll-snap-align:start;
+
+  transform:translateZ(0);
+
+  backface-visibility:hidden;
+
+  will-change:transform;
+
+  contain:layout paint style;
+}
+
+
+/* HOVER */
+.quick-card:hover{
+  transform:translateY(-4px);
+  background:#3a3a3a;
+}
+
+/* TOUCH FIX */
+.quick-card:focus,
+.quick-card:active{
+  outline:none;
+  background:linear-gradient(145deg,#2a2a2a,#1c1c1c);
+  color:#fff;
+}
